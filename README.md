@@ -110,7 +110,7 @@ ExifTool は `brew install exiftool` で入ります。未導入のときは、�
 
 起動時に更新を確認します（24 時間間隔）。メニューの「JPStellaVeil」→「更新を確認…」からいつでも手動で確認でき、同じメニューの「起動時に自動で更新を確認」で自動確認を切り替えられます。
 
-[Sparkle](https://sparkle-project.org) を使い、更新フィードは GitHub Pages 上の [appcast.xml](https://junpeiwada.github.io/JPStellaVeil/appcast.xml) です。配信物は EdDSA 署名で検証されます。
+[Sparkle](https://sparkle-project.org) を使い、更新フィードは GitHub Pages 上の [appcast.xml](https://junpeiwada.com/JPStellaVeil/appcast.xml) です。配信物は EdDSA 署名で検証されます。
 
 ## ビルド
 

@@ -53,7 +53,7 @@ targets:
         # Photoshop を操作する際にシステムが表示する許可ダイアログの文面。
         NSAppleEventsUsageDescription: "空マスクを生成するために Adobe Photoshop を操作します。"
         # Sparkle: 更新フィード（GitHub Pages でホストする appcast）
-        SUFeedURL: "https://junpeiwada.github.io/JPStellaVeil/appcast.xml"
+        SUFeedURL: "https://junpeiwada.com/JPStellaVeil/appcast.xml"
         # Sparkle: appcast 署名検証用の EdDSA 公開鍵。
         # 公開鍵なのでリポジトリに含めてよい。対応する秘密鍵はキーチェーンに保存され、
         # CI 署名用に Secret SPARKLE_PRIVATE_KEY へ登録してある。
